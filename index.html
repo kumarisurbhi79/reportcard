@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Card</title>
+    <style>
+            *{
+                user-select: none;
+                cursor: default !important;
+            }
+            body{
+                margin: 0;
+                padding: 40px 40px;
+                background-color: snow;
+            }
+            .report{
+                background-color: white;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 5px 20px pink;
+            }
+            h1{
+                text-align: center;
+                color: black;
+            }
+            .head{
+                text-align: center;
+                font-size: 18px;
+                color: #7f8c8d;
+            }
+            table{
+                width: 100%;
+                border-collapse: collapse;
+            }
+            td{
+                border: 1px solid #dcdde1;
+                padding: 12px;
+                text-align: center;
+            }
+            th{
+                border: 1px solid #dcdde1;
+                padding: 12px;
+                text-align: center;
+                color: white;
+                font-weight: bold;
+                background-color: #2980b9;
+            }
+            tr:nth-child{
+                background-color: #f8f9fa;
+            }
+            tr:hover{
+                background-color: #ecf0f1;
+            }
+            tr.row td{
+                background-color: #dff9fb;
+                font-weight: bold;
+                text-align: center;
+                font-style: italic;
+            }
+            tr.row1 td{
+            background-color:#e8f8f5;
+            font-weight: bold;
+            color: #2c3e50;
+            }
+            .sig{
+                display: flex;
+                justify-content: space-between;
+                margin-top: 50px;
+                gap:10px;
+            }
+            .sig p{
+                border-top: 1px solid #7f8c8d;
+                text-align: center;
+                font-weight: bold;
+                color: #34495e;
+            }
+
+
+    </style>
+</head>
+<body>
+    <div class="report">
+    <h1>2nd Semester Report Card</h1>
+   <p class="head">Annual Examination Exams</p>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Student Name</th>
+            <th>Marks</th>
+            <th>Grade</th>
+        </tr>
+        <tr>
+            <td>Zoology</td>
+            <td>90</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>Botany</td>
+            <td>95</td>
+            <td>A+</td>
+        </tr>
+        <tr>
+            <td>Chemistry</td>
+            <td>85</td>
+            <td>B+</td>
+        </tr>
+        <tr>
+            <td>Swachh Bharat</td>
+            <td>90</td>
+            <td>A+</td>
+        </tr>
+        <tr>
+            <td>English</td>
+            <td>90</td>
+            <td>A+</td>
+        </tr>
+        <tr class="row">
+            <td colspan="3">Internal Assessments </td>
+        </tr>
+        <tr>
+            <td>Attendance</td>
+<td>80%</td>
+<td>100%</td>
+        </tr>
+        <tr>
+         <td>Assignments</td>
+         <td>80%</td>
+<td>100%</td>   
+        </tr>
+        <tr>
+            <td>Projects</td> 
+            <td>80%</td>
+<td>100%</td>
+        </tr>
+
+  <tr class="row1">
+    <td colspan="2">Total Marks</td>
+    <td>500</td>
+  </tr>
+    </table>
+  <div class="sig">
+    <p>Teacher's Signature</p>
+     <p>Principal's Signature</p>
+   </div>
+   </div>
+</body>
+</html>
